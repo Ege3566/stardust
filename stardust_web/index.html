@@ -1,0 +1,942 @@
+<!doctype html>
+<html lang="tr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>STARDUST | ROKET TAKIMI</title>
+    <link rel="stylesheet" href="style.css" />
+    <link rel="icon" type="image/jpeg" href="img/logo.jpg" />
+    <meta
+      property="og:title"
+      content="Stardust Roket Takımı | Yerli Havacılık Teknolojileri"
+    />
+    <meta
+      property="og:description"
+      content="Yüksek irtifa roket sistemleri, aviyonik yazılımlar ve 3D CAD tasarımları."
+    />
+    <meta property="og:image" content="img/roketresim.jpg" />
+  </head>
+  <body>
+    <!-- Navigasyon Barı-->
+    <header>
+      <nav class="navbar">
+        <div class="logo">
+          <img src="img/logo.jpg" alt="STARDUST Logo" class="nav-logo-img" />
+          <span class="logo-main">STARDUST</span>
+        </div>
+        <button
+          class="menu-toggle"
+          id="menuToggle"
+          aria-label="Menüyü Aç/Kapat"
+        >
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+        <ul class="nav-links" id="navLinks">
+          <li><a href="#hakkimizda">Hakkımızda</a></li>
+          <li><a href="#projeler">Projelerimiz</a></li>
+          <li><a href="#cad-tasarim">3D Tasarım</a></li>
+          <li><a href="#haberler">Haberler</a></li>
+          <li><a href="#ekip">Ekibimiz</a></li>
+          <li>
+            <a
+              href="https://instagram.com/STARDUST_ROKET"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="nav-insta"
+            >
+              @STARDUST_ROKET
+            </a>
+          </li>
+          <li>
+            <button class="btn-auth-trigger" id="openAuthBtn">
+              Giriş Yap / Kayıt
+            </button>
+          </li>
+        </ul>
+      </nav>
+    </header>
+
+    <!-- Hero Bölümü -->
+    <section class="hero">
+      <div class="hero-content">
+        <div class="hero-logo-wrapper">
+          <img
+            src="img/logo.jpg"
+            alt="STARDUST Roket Takımı"
+            class="hero-logo-img"
+          />
+        </div>
+        <h1>STARDUST</h1>
+        <p class="hero-subtitle">ROKET TAKIMI</p>
+        <p class="hero-text">
+          Bir roketin her parçasını merakla ele alıyor, inceliyor;
+          elektroniğinden yazılımına, tasarımından testlerine kadar birlikte
+          geliştiriyoruz.
+        </p>
+        <div class="hero-buttons">
+          <a href="#projeler" class="btn-primary">Projelerimizi İncele</a>
+          <button class="btn-secondary" id="heroAuthBtn">Ekip Girişi</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Hakkımızda -->
+    <section id="hakkimizda" class="section container">
+      <div class="section-header">
+        <h2>HAKKIMIZDA</h2>
+        <p class="subtitle">Teorik Mühendislikten Saha Uygulamasına</p>
+      </div>
+      <div class="about-card">
+        <p>
+          2023 yılından bu yana Havacılık ve uzay teknolojileri alanında yerli mühendislik çözümleri
+          geliştirmek amacıyla kurulan Stardust Roket Takımı, teorik mühendislik
+          bilgisini saha tecrübesiyle birleştiren donanımlı bir ekipten
+          oluşmaktadır. TEKNOFEST Roket Yarışmaları başta olmak üzere farklı
+          kategorilerde tasarlayıp ürettiğimiz suborbital roket sistemleriyle
+          yüksek irtifa uçuşlarında görev yükü entegrasyonu, otonom kurtarma ve
+          telemetri veri aktarımı alanlarında özgün çözümler sunuyoruz.
+        </p>
+        <p>
+          Görev anlayışımız; aerodinamik tasarımdan gövde imalatına, aviyonik
+          yazılımlardan piroteknik kurtarma mekanizmalarına kadar tüm alt
+          sistemleri uluslararası havacılık standartlarına ve yarışma
+          şartnamelerine tam uyumla geliştirmektir.
+        </p>
+      </div>
+    </section>
+
+    <!-- Projelerimiz -->
+    <section id="projeler" class="section container bg-alt">
+      <div class="section-header">
+        <h2>Roket Sistemlerimiz</h2>
+        <p class="subtitle">
+          Uçuş Testleri Gerçekleştirilen Alt Sistem Tasarımları
+        </p>
+      </div>
+
+      <!-- Apollonia Card -->
+      <div id="apollonia" class="project-card">
+        <div class="project-header">
+          <h3>Apollonia – Orta İrtifa Roket Sistemi</h3>
+          <span class="tag tag-blue">3000m Kategori</span>
+        </div>
+        <p class="project-desc">
+          Yüksek yapısal mukavemet sağlayan kompozit elyaf sarım gövde mimarisi,
+          çift yedekli aviyonik kontrol yapısı ve bağımsız faydalı yük fırlatma
+          mekanizması.
+        </p>
+
+        <div class="table-responsive">
+          <table class="specs-table">
+            <thead>
+              <tr>
+                <th>Parametre / Alt Sistem</th>
+                <th>Teknik Özellik ve Performans Verisi</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong>Toplam Boy / Çap</strong></td>
+                <td>2745 mm Boy / 140 mm Dış Çap</td>
+              </tr>
+              <tr>
+                <td><strong>Kalkış / Kuru Ağırlık</strong></td>
+                <td>27.132 g Kalkış / 18.783 g Kuru Ağırlık</td>
+              </tr>
+              <tr>
+                <td><strong>Motor / İtki</strong></td>
+                <td>Cesaroni Technology Inc. 8429-M2020</td>
+              </tr>
+              <tr>
+                <td><strong>Tepe İrtifası / Max Hız</strong></td>
+                <td>3028 m Tepe İrtifası / 272 m/s (0,81 Mach)</td>
+              </tr>
+              <tr>
+                <td><strong>Faydalı Yük (Görev Yükü)</strong></td>
+                <td>
+                  4000 g Bilimsel Görev Yükü (BF350-3AA Gerinim Ölçer ve HX711
+                  modülü ile malzeme şekil değişimi takibi)
+                </td>
+              </tr>
+              <tr>
+                <td><strong>Kurtarma Sistemi</strong></td>
+                <td>
+                  2 aşamalı kara barut ateşleme; 90 cm Marş Paraşütü, 300 cm Ana
+                  Paraşüt, 120 cm Bağımsız Uydu Paraşütü
+                </td>
+              </tr>
+              <tr>
+                <td><strong>İtki / Ağırlık ve Stabilite</strong></td>
+                <td>
+                  7,593 İtki/Ağırlık Oranı / 1,66 cal Stabilite (0,3 Mach)
+                </td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+
+      <!-- StarDust Card -->
+      <div id="stardust" class="project-card">
+        <div class="project-header">
+          <h3>StarDust – İleri Düzey Roket Sistemi</h3>
+          <span class="tag tag-green">2000m Kategori</span>
+        </div>
+        <p class="project-desc">
+          Aerodinamik stabilitesi yüksek fiberglass gövde yapısı ve 4 kg
+          standart görev yükü taşıma kapasitesiyle optimizasyonu sağlanmış roket
+          mimarisi.
+        </p>
+
+        <div class="table-responsive">
+          <table class="specs-table">
+            <thead>
+              <tr>
+                <th>Parametre / Alt Sistem</th>
+                <th>Teknik Özellik ve Performans Verisi</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong>Toplam Boy & Çap</strong></td>
+                <td>1750 mm Boy / 126 mm Dış Çap</td>
+              </tr>
+              <tr>
+                <td><strong>Kalkış & Kuru Ağırlık</strong></td>
+                <td>14.135 g Kalkış / 6.687 g Kuru Ağırlık</td>
+              </tr>
+              <tr>
+                <td><strong>Motor & İtki</strong></td>
+                <td>Cesaroni L1050 Blue Streak Roket Motoru</td>
+              </tr>
+              <tr>
+                <td><strong>Tepe İrtifası & Max Hız</strong></td>
+                <td>2201 m Tepe İrtifası / 230 m/s (0,69 Mach)</td>
+              </tr>
+              <tr>
+                <td><strong>Faydalı Yük</strong></td>
+                <td>4000 g Taşınabilir Standart Görev Yükü</td>
+              </tr>
+              <tr>
+                <td><strong>Kurtarma Sistemi</strong></td>
+                <td>
+                  4,5 g Kara barut ayırma mekanizması; 170 cm Ana Paraşüt
+                  (Sarı), 110 cm Görev Yükü Paraşütü (Kırmızı)
+                </td>
+              </tr>
+              <tr>
+                <td><strong>İtki / Ağırlık ve Stabilite</strong></td>
+                <td>8,6 İtki/Ağırlık Oranı / 1,59 cal Stabilite (0,3 Mach)</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3D CAD Tasarım & Simülasyon -->
+    <section id="cad-tasarim" class="section container">
+      <div class="section-header">
+        <h2>3D CAD Modeli ve Aerodinamik Simülasyon</h2>
+        <p class="subtitle">
+          OpenRocket ve Yapısal Analiz Yazılımları İle Doğrulanmış Tasarım
+        </p>
+      </div>
+      <div class="cad-wrapper">
+        <div class="cad-image-container">
+          <img
+            src="img/roket.png"
+            alt="OpenRocket 3D Roket CAD Tasarımı"
+            class="cad-img"
+          />
+        </div>
+        <div class="cad-details">
+          <h3>Aerodinamik Uçuş Simülasyon Verileri</h3>
+          <p class="cad-desc">
+            Roket gövdemizin burun konisi, aviyonik kompartımanı, motor kundağı
+            ve kanatçık geometrisi OpenRocket simülasyon ortamında test edilerek
+            en optimum stabilite marjı elde edilmiştir.
+          </p>
+          <table class="specs-table">
+            <tbody>
+              <tr>
+                <td><strong>Toplam Uzunluk</strong></td>
+                <td>311 cm</td>
+              </tr>
+              <tr>
+                <td><strong>Maksimum Çap</strong></td>
+                <td>13 cm</td>
+              </tr>
+              <tr>
+                <td><strong>Kuru Kütle (Motorsuz)</strong></td>
+                <td>18.752 g</td>
+              </tr>
+              <tr>
+                <td><strong>Kalkış Kütlesi (Motorlu)</strong></td>
+                <td>24.784 g</td>
+              </tr>
+              <tr>
+                <td><strong>Hesaplanan Apogee (Tepe İrtifası)</strong></td>
+                <td>3195 m</td>
+              </tr>
+              <tr>
+                <td><strong>Maksimum Hız</strong></td>
+                <td>274 m/s (Mach 0.818)</td>
+              </tr>
+              <tr>
+                <td><strong>Maksimum İvme</strong></td>
+                <td>172 m/s²</td>
+              </tr>
+              <tr>
+                <td><strong>Stabilite Marjı</strong></td>
+                <td>2.08 cal (M=0 iken)</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- Haberler ve Güncel Gelişmeler (Slayt / Slider) -->
+    <section id="haberler" class="section container bg-alt">
+      <div class="section-header">
+        <h2>Haberler ve Güncel Gelişmeler</h2>
+        <p class="subtitle">
+          Takımımızın Katıldığı Projeler ve Teknik Başarılar
+        </p>
+      </div>
+
+      <div class="slider-container">
+        <div class="slider-wrapper" id="newsSlider">
+          <!-- 1. Slayt: GreenTech / COP31 -->
+          <div class="slide">
+            <div class="slide-image">
+              <img
+                src="img/cop31.jpg"
+                alt="Stardust Roket Takımı GreenTech COP31 Katılımı"
+              />
+            </div>
+            <div class="slide-content">
+              <span class="tag tag-green">GreenTech / COP31</span>
+              <h3>Sürdürülebilir İklim ve Çevre Dostu Teknoloji</h3>
+              <p>
+                Stardust Roket Takımı olarak çevre dostu teknolojik dönüşüm ve iklim
+                bilinci projesinde yer aldık. Ekibimiz, yeşil dönüşüm
+                odaklı GREENTECH (COP31) projesine katılarak başarı sertifikası
+                almaya hak kazanmıştır.
+              </p>
+            </div>
+          </div>
+
+          <!-- 2. Slayt: Apollonia Uçuş Testi -->
+          <div class="slide">
+            <div class="slide-image">
+              <img src="img/roket.png" alt="Apollonia 3D Tasarım" />
+            </div>
+            <div class="slide-content">
+              <span class="tag tag-blue">3000m Kategori</span>
+              <h3>Apollonia Roket Modeli Doğrulandı</h3>
+              <p>
+                Orta irtifa roket sistemimiz Apollonia'nın aerodinamik ve mukavemet
+                analizleri OpenRocket ve ANSYS ortamında başarıyla simüle edildi.
+              </p>
+            </div>
+          </div>
+
+          <!-- 3. Slayt: Aviyonik AR-GE -->
+          <div class="slide">
+            <div class="slide-image">
+              <img src="img/roketresim.jpg" alt="Sistem Testleri" />
+            </div>
+            <div class="slide-content">
+              <span class="tag tag-blue">AR-GE & Yazılım</span>
+              <h3>Otonom Kurtarma Mimarisi Testleri</h3>
+              <p>
+                Gelişmiş uçuş bilgisayarımız ve telemetri modüllerimiz
+                yer istasyonu veri aktarım testlerinden başarıyla geçti.
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Sağ / Sol Ok Butonları -->
+        <button
+          class="slider-btn prev-btn"
+          id="prevSlideBtn"
+          aria-label="Önceki Slayt"
+        >
+          &#10094;
+        </button>
+        <button
+          class="slider-btn next-btn"
+          id="nextSlideBtn"
+          aria-label="Sonraki Slayt"
+        >
+          &#10095;
+        </button>
+
+        <!-- Slayt Noktaları (Indicators) -->
+        <div class="slider-dots" id="sliderDots">
+          <span class="dot active" data-slide="0"></span>
+          <span class="dot" data-slide="1"></span>
+          <span class="dot" data-slide="2"></span>
+        </div>
+      </div>
+    </section>
+
+    <!-- Aviyonik (Menüden kaldırıldı ama sayfada aşağı kaydırınca görünecek) -->
+    <section id="aviyonik" class="section container">
+      <div class="section-header">
+        <h2>Gelişmiş Aviyonik ve Yazılım Mimarisi</h2>
+        <p class="subtitle">Çift Yedekli Otonom Uçuş Kontrol ve Telemetri</p>
+      </div>
+
+      <div class="grid-3">
+        <div class="card">
+          <h4>Özgün PCB ve Sensör Füzyonu</h4>
+          <p>
+            STM32/ATmega2560 tabanlı özgün PCB mimarisi. BMP180/BMP390
+            barometrik basınç sensörü, MPU-9250/BMI088 IMU ve u-blox GPS
+            verileri Kalman Filtresi kullanılarak gürültüsüz işlenir.
+          </p>
+        </div>
+
+        <div class="card">
+          <h4>Otonom Kurtarma Algoritması</h4>
+          <p>
+            30 m/s² üzerindeki ivmeyle uçuş doğrulanır. Apogee tepe noktasında
+            80° üzeri eksen eğimi ve barometrik basınç değişimi ile ilk ayrılma
+            tetiklenirken, 500m irtifada ikinci ana paraşüt piroteknik olarak
+            ateşlenir.
+          </p>
+        </div>
+
+        <div class="card">
+          <h4>Telemetri ve Yer İstasyonu</h4>
+          <p>
+            RRC3 Sport Altimeter yedek kurtarma kartı tam bağımsız çalışır. E32
+            LoRa (433/868 MHz) modülleri 5 km üzerindeki mesafeden 5 Hz
+            frekansla anlık telemetri verisini yer istasyonuna iletir.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Ekibimiz -->
+    <section id="ekip" class="section container bg-alt">
+      <div class="section-header">
+        <h2>Çalışma Gruplarımız ve Ekibimiz</h2>
+        <p class="subtitle">Disiplinlerarası Mühendislik Organizasyonu</p>
+      </div>
+
+      <!-- Çalışma Disiplinleri -->
+      <div class="grid-2">
+        <div class="card">
+          <h4>Yönetim ve Sistem Entegrasyonu</h4>
+          <p>
+            Proje yönetimi, şartname kontrolü, genel koordinasyon ve 3D CAD
+            montaj entegrasyonu sorumluluğu.
+          </p>
+        </div>
+        <div class="card">
+          <h4>Aerodinamik ve Mekanik Tasarım</h4>
+          <p>
+            Gövde kompozit sarımı, ANSYS yapısal mukavemet analizleri, motor
+            kundağı ve burun konisi üretimi.
+          </p>
+        </div>
+        <div class="card">
+          <h4>Aviyonik ve Gömülü Yazılım</h4>
+          <p>
+            Özgün PCB tasarımı, gömülü C/C++ algoritmaları, Kalman Filtresi
+            yazımı ve LoRa haberleşme entegrasyonu.
+          </p>
+        </div>
+        <div class="card">
+          <h4>Kurtarma ve Piroteknik Sistemler</h4>
+          <p>
+            Paraşüt boyutlandırma hesapları, kara barut hacim hesaplama/testleri
+            ve şok kordonu mukavemet doğrulamaları.
+          </p>
+        </div>
+      </div>
+
+      <!-- Ekip Üyeleri Başlığı -->
+      <div class="team-members-header">
+        <h3>Takım Üyelerimiz</h3>
+      </div>
+
+      <!-- Ekip Üyeleri Grid Kapsayıcısı -->
+      <div class="team-members-grid">
+        <!-- 1. Mehmet Burak Doğan -->
+        <div class="member-card">
+          <div class="member-photo-wrapper">
+            <img
+              src="img/MEHMET.jpg"
+              alt="Mehmet Burak Doğan"
+              class="member-img team-img"
+            />
+          </div>
+          <div class="member-info">
+            <h4>Mehmet Burak Doğan</h4>
+            <p class="member-role">KAPTAN</p>
+          </div>
+        </div>
+
+        <!-- 2. Onurkan Demir -->
+        <div class="member-card">
+          <div class="member-photo-wrapper">
+            <img
+              src="img/onurkan.jpg"
+              alt="Onurkan Demir"
+              class="member-img team-img"
+            />
+          </div>
+          <div class="member-info">
+            <h4>Onurkan Demir</h4>
+            <p class="member-role">YAZILIM / TAKIM LİDERİ</p>
+          </div>
+        </div>
+
+        <!-- 3. Emre Akbalık -->
+        <div class="member-card">
+          <div class="member-photo-wrapper">
+            <img
+              src="img/EMRE.jpg"
+              alt="Emre Akbalık"
+              class="member-img team-img"
+            />
+          </div>
+          <div class="member-info">
+            <h4>Emre Akbalık</h4>
+            <p class="member-role">YAZILIM / EKİP ÜYESİ</p>
+          </div>
+        </div>
+
+        <!-- 4. Ege Palalı -->
+        <div class="member-card">
+          <div class="member-photo-wrapper">
+            <img
+              src="img/EGE.jpg"
+              alt="Ege Palalı"
+              class="member-img team-img"
+            />
+          </div>
+          <div class="member-info">
+            <h4>Ege Palalı</h4>
+            <p class="member-role">YAZILIM / EKİP ÜYESİ</p>
+          </div>
+        </div>
+
+        <!-- 5. Ege Gürbüz -->
+        <div class="member-card">
+          <div class="member-photo-wrapper">
+            <img
+              src="img/EGEGURBUZ.jpg"
+              alt="EGE GÜRBÜZ"
+              class="member-img team-img"
+            />
+          </div>
+          <div class="member-info">
+            <h4>EGE GÜRBÜZ</h4>
+            <p class="member-role">AVİYONİK / AVİYONİK EKİP LİDERİ</p>
+          </div>
+        </div>
+
+        <!-- 6. Deniz Gökkaya -->
+        <div class="member-card">
+          <div class="member-photo-wrapper">
+            <img
+              src="img/DENİZ.jpg"
+              alt="DENİZ GÖKKAYA"
+              class="member-img team-img"
+            />
+          </div>
+          <div class="member-info">
+            <h4>DENİZ GÖKKAYA</h4>
+            <p class="member-role">AVİYONİK / EKİP ÜYESİ</p>
+          </div>
+        </div>
+
+        <!-- 7. Hamza Zengin -->
+        <div class="member-card">
+          <div class="member-photo-wrapper">
+            <img
+              src="img/HAMZA.jpg"
+              alt="Hamza Zengin"
+              class="member-img team-img"
+            />
+          </div>
+          <div class="member-info">
+            <h4>Hamza Zengin</h4>
+            <p class="member-role">AVİYONİK / EKİP ÜYESİ</p>
+          </div>
+        </div>
+
+        <!-- 8. Çağnur -->
+        <div class="member-card">
+          <div class="member-photo-wrapper">
+            <img
+              src="img/caganur.jpg"
+              alt="Çağnur"
+              class="member-img team-img"
+            />
+          </div>
+          <div class="member-info">
+            <h4>Çağnur Arzum Aksu</h4>
+            <p class="member-role">TASARIM / EKİP ÜYESİ</p>
+          </div>
+        </div>
+
+        <!-- 9. Muhammed Karaca -->
+        <div class="member-card">
+          <div class="member-photo-wrapper">
+            <img
+              src="img/MUHAMMED.jpg"
+              alt="MUHAMMED KARACA"
+              class="member-img team-img"
+            />
+          </div>
+          <div class="member-info">
+            <h4>MUHAMMED KARACA</h4>
+            <p class="member-role">ÜRETİM / EKİP ÜYESİ</p>
+          </div>
+        </div>
+
+        <!-- 10. Mehmet Değirmenci -->
+        <div class="member-card">
+          <div class="member-photo-wrapper">
+            <img
+              src="img/MEHMETDEGİRMENCİ.jpg"
+              alt="MEHMET DEĞİRMENCİ"
+              class="member-img team-img"
+            />
+          </div>
+          <div class="member-info">
+            <h4>MEHMET DEĞİRMENCİ</h4>
+            <p class="member-role">ÜRETİM / EKİP ÜYESİ</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- İletişim Bölümü (Menüden kaldırıldı ama sayfada aşağı kaydırınca görünecek ve formu çalışacak) -->
+    <section id="iletisim" class="section container">
+      <div class="section-header">
+        <h2>Bize Ulaşın</h2>
+        <p class="subtitle">Sponsorluk, İş Birliği ve Teknik İletişim İçin</p>
+      </div>
+
+      <div class="contact-wrapper grid-2">
+        <!-- İletişim Bilgileri -->
+        <div class="card contact-info-card">
+          <h4>İletişim Kanalı</h4>
+          <p>
+            Stardust Roket Takımı ile doğrudan iletişime geçmek için e-posta
+            gönderebilir veya iletişim formunu doldurabilirsiniz.
+          </p>
+
+          <div class="contact-detail-item">
+            <span class="contact-label">E-Posta Adresi:</span>
+            <a href="mailto:stardustroket@gmail.com" class="contact-email-link">
+              stardustroket@gmail.com
+            </a>
+          </div>
+
+          <div class="contact-detail-item">
+            <span class="contact-label">Instagram:</span>
+            <a
+              href="https://instagram.com/STARDUST_ROKET"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="contact-email-link"
+            >
+              @STARDUST_ROKET
+            </a>
+          </div>
+        </div>
+
+        <!-- İletişim Formu -->
+        <div class="card contact-form-card">
+          <form id="contactForm" class="contact-form">
+            <div class="input-group">
+              <label for="contactName">Adınız Soyadınız</label>
+              <input
+                type="text"
+                id="contactName"
+                placeholder="Adınız Soyadınız"
+                required
+              />
+            </div>
+            <div class="input-group">
+              <label for="contactEmail">E-Posta Adresiniz</label>
+              <input
+                type="email"
+                id="contactEmail"
+                placeholder="ornek@email.com"
+                required
+              />
+            </div>
+            <div class="input-group">
+              <label for="contactMessage">Mesajınız</label>
+              <textarea
+                id="contactMessage"
+                rows="4"
+                placeholder="Mesajınızı buraya yazın..."
+                required
+              ></textarea>
+            </div>
+            <button type="submit" class="btn-primary btn-full">
+              Mesaj Gönder
+            </button>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+      <div class="footer-content container">
+        <div class="footer-brand">
+          <span class="logo-main">STARDUST</span> ROCKET TEAM
+          <p>Yerli ve Milli Yüksek İrtifa Havacılık Teknolojileri</p>
+        </div>
+        <div class="footer-social">
+          <a
+            href="https://instagram.com/STARDUST_ROKET"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="social-link"
+          >
+            Instagram: @STARDUST_ROKET
+          </a>
+        </div>
+        <div class="footer-legal">
+          <button class="legal-link-btn" id="openKvkkBtn">KVKK</button>
+          <span class="legal-separator">•</span>
+          <button class="legal-link-btn" id="openTermsBtn">
+            Kullanım Koşulları
+          </button>
+          <span class="legal-separator">•</span>
+          <button class="legal-link-btn" id="openInfoBtn">
+            Bilgi & Çerez Politikası
+          </button>
+        </div>
+        <p class="copyright">
+          &copy; 2026 Stardust Roket Takımı. Tüm Hakları Saklıdır.
+        </p>
+      </div>
+    </footer>
+
+    <!-- Giriş / Kayıt Modal -->
+    <div id="authModal" class="modal" role="dialog" aria-hidden="true">
+      <div class="modal-content">
+        <button class="close-btn" id="closeAuthBtn" aria-label="Kapat">
+          &times;
+        </button>
+
+        <div class="auth-tabs">
+          <button id="tabLoginBtn" class="tab-btn active">Giriş Yap</button>
+          <button id="tabRegisterBtn" class="tab-btn">Kayıt Ol</button>
+        </div>
+
+        <!-- Giriş Formu -->
+        <form id="loginForm" class="auth-form active">
+          <h3>Sisteme Giriş</h3>
+          <div class="input-group">
+            <label for="loginUsername">Kullanıcı Adı</label>
+            <input
+              type="text"
+              id="loginUsername"
+              placeholder="Kullanıcı adınızı girin"
+              required
+            />
+          </div>
+          <div class="input-group">
+            <label for="loginPassword">Şifre</label>
+            <input
+              type="password"
+              id="loginPassword"
+              placeholder="Şifrenizi girin"
+              required
+            />
+          </div>
+          <button type="submit" class="btn-primary btn-full">Giriş Yap</button>
+        </form>
+
+        <!-- Kayıt Formu -->
+        <form id="registerForm" class="auth-form">
+          <h3>Yeni Hesap Oluştur</h3>
+          <div class="input-group">
+            <label for="regUsername">Kullanıcı Adı</label>
+            <input
+              type="text"
+              id="regUsername"
+              placeholder="Kullanıcı adı belirleyin"
+              required
+            />
+          </div>
+          <div class="input-group">
+            <label for="regPassword">Şifre</label>
+            <input
+              type="password"
+              id="regPassword"
+              placeholder="Güçlü bir şifre girin"
+              required
+            />
+          </div>
+          <button type="submit" class="btn-primary btn-full">Kayıt Ol</button>
+        </form>
+      </div>
+    </div>
+
+    <!-- KVKK & Yasal Aydınlatma Modalı -->
+    <div id="kvkkModal" class="modal" role="dialog" aria-hidden="true">
+      <div class="modal-content modal-large">
+        <button class="close-btn" id="closeKvkkBtn" aria-label="Kapat">
+          &times;
+        </button>
+
+        <div class="auth-tabs">
+          <button id="tabKvkkBtn" class="tab-btn active">
+            KVKK Aydınlatma Metni
+          </button>
+          <button id="tabTermsBtn" class="tab-btn">Kullanım Koşulları</button>
+          <button id="tabInfoBtn" class="tab-btn">
+            Bilgi & Çerez Politikası
+          </button>
+        </div>
+
+        <div class="legal-body">
+          <!-- KVKK Metni -->
+          <div id="kvkkText" class="legal-tab-content active">
+            <h3>
+              STARDUST ROKET TAKIMI KİŞİSEL VERİLERİN İŞLENMESİ AYDINLATMA METNİ
+            </h3>
+            <p>
+              Stardust Roket Takımı ("Takım") olarak, 6698 sayılı Kişisel
+              Verilerin Korunması Kanunu ("KVKK") uyarınca, veri sorumlusu
+              sıfatıyla kişisel verilerinizin gizliliğine ve güvenliğine en
+              yüksek düzeyde önem veriyoruz.
+            </p>
+            <h4>1. İşlenen Kişisel Verileriniz ve Toplama Yöntemleri</h4>
+            <p>
+              Web sitemiz üzerinden dijital ortamda toplanan kişisel verileriniz
+              şunlardır:
+            </p>
+            <ul>
+              <li>
+                <strong>Kimlik ve İletişim Bilgileri:</strong> İletişim ve kayıt
+                formları aracılığıyla ilettiğiniz Ad, Soyad, E-Posta adresi.
+              </li>
+              <li>
+                <strong>İşlem Güvenliği Bilgileri:</strong> Üyelik sisteminde
+                bcrypt algoritması ile kriptografik olarak hash'lenmiş şifre
+                kayıtları, IP adresleri ve sistem erişim logları.
+              </li>
+            </ul>
+            <h4>2. Kişisel Verilerin İşlenme Amaçları</h4>
+            <p>
+              Kişisel verileriniz; takım içi yetkilendirme süreçlerinin
+              yürütülmesi, iletişim taleplerinizin yanıtlanması, TEKNOFEST ve
+              operasyonel havacılık süreçlerinde teknik bildirimlerin sağlanması
+              amaçlarıyla işlenmektedir.
+            </p>
+            <h4>3. Verilerin Aktarımı ve Korunması</h4>
+            <p>
+              Toplanan veriler hiçbir surette 3. taraf ticari kurum veya
+              şahıslarla paylaşılmaz. Verileriniz yerel sunucu mimarimizde
+              şifrelenmiş veri tabanlarında güvenle saklanmaktadır.
+            </p>
+            <h4>4. KVKK Kapsamındaki Haklarınız (Madde 11)</h4>
+            <p>
+              Veri sahibi olarak
+              <strong>stardustroket@gmail.com</strong> e-posta adresine
+              başvurarak verilerinizin silinmesini, anonim hale getirilmesini
+              veya düzeltilmesini talep etme hakkına sahipsiniz.
+            </p>
+          </div>
+
+          <!-- Kullanım Koşulları Metni -->
+          <div id="termsText" class="legal-tab-content">
+            <h3>STARDUST ROKET TAKIMI WEB SİTESİ KULLANIM KOŞULLARI</h3>
+            <p>
+              Bu web sitesini ziyaret ederek veya üyelik oluşturarak aşağıdaki
+              fikri mülkiyet ve kullanım şartlarını kabul etmiş sayılırsınız:
+            </p>
+            <h4>1. Fikri ve Sınai Mülkiyet Hakları</h4>
+            <p>
+              Sitede sunulan 3D CAD modelleri, OpenRocket simülasyon çıktıları,
+              aviyonik PCB şemaları, gömülü yazılım algoritmaları ve görsel
+              materyallerin tüm telif hakları Stardust Roket Takımı'na aittir.
+              Yazılı izin alınmaksızın kopyalanması, çoğaltılması veya ticari
+              projelerde kullanılması 5846 sayılı Fikir ve Sanat Eserleri Kanunu
+              uyarınca yasaktır.
+            </p>
+            <h4>2. Sistem Güvenliği ve Sorumluluk</h4>
+            <p>
+              Sisteme yetkisiz erişim sağlama (hacking), sunucu veri tabanlarına
+              manipülatif istekler gönderme veya zararlı yazılım enjekte etme
+              girişiminde bulunan kullanıcılar hakkında yasal işlem başlatma
+              hakkı saklıdır.
+            </p>
+          </div>
+
+          <!-- Bilgi & Çerez Politikası Metni -->
+          <div id="infoText" class="legal-tab-content">
+            <h3>ÇEREZ (COOKIE) VE BİLGİ HİZMETLERİ POLİTİKASI</h3>
+            <p>
+              Stardust Roket Takımı web portalı, teknik işlevselliği artırmak ve
+              güvenli oturum yönetimi sunmak amacıyla çerezler kullanmaktadır.
+            </p>
+            <h4>1. Kullanılan Çerez Türleri</h4>
+            <ul>
+              <li>
+                <strong>Zorunlu Oturum Çerezleri:</strong> Üyelik girişi
+                yapıldığında oturumunuzun aktif kalmasını sağlayan teknik
+                çerezlerdir.
+              </li>
+              <li>
+                <strong>Tercih Çerezleri:</strong> Çerez onay durumunuzu
+                hafızada tutan `localStorage` yapılarıdır.
+              </li>
+            </ul>
+            <h4>2. Çerez Kontrolü</h4>
+            <p>
+              Tarayıcı ayarlarınız üzerinden çerez engelleme işlemini
+              gerçekleştirebilirsiniz; ancak çerezlerin engellenmesi durumunda
+              sistem giriş yetkilendirmelerinde aksamalar yaşanabilir.
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Çerez (Cookie) Bildirim Bandı -->
+    <div
+      id="cookieBanner"
+      class="cookie-banner"
+      role="region"
+      aria-label="Çerez Bildirimi"
+    >
+      <div class="cookie-content container">
+        <p>
+          Sitemizde kullanıcı deneyimini iyileştirmek, oturum güvenliğini
+          sağlamak ve portal hizmetlerini sunabilmek amacıyla çerezler
+          kullanılmaktadır. Detaylı bilgi için
+          <button id="openKvkkFromCookie" class="cookie-link">
+            Çerez ve KVKK Politikamızı
+          </button>
+          inceleyebilirsiniz.
+        </button>
+        <button id="acceptCookiesBtn" class="btn-primary btn-cookie">
+          Kabul Et ve Kapat
+        </button>
+      </div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
